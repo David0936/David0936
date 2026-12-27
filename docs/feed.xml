@@ -1,10 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
-    <title>David Yu · 小鱼的书桌</title>
+    <title>DAVID YU · 小鱼的书桌</title>
     <link>https://claworld.club/#library</link>
     <atom:link href="https://claworld.club/feed.xml" rel="self" type="application/rss+xml" />
-    <description>于义航的工厂手记、独立产品、实操教程与人物写作。</description>
+    <description>小鱼的工厂手记、独立产品、实操教程与人物写作。</description>
     <language>zh-CN</language>
     <item>
       <title>用 AI 做完一座工厂，我最想给你看的，是那个没动的罐子</title>
