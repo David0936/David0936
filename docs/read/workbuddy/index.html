@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><title>我把“不答哥”装进 WorkBuddy，顺手让他拆了我的账号 · David Yu</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="首次唤醒没有按预想工作，换成一个明确任务以后发生了什么？"><link rel="canonical" href="https://claworld.club/read/workbuddy/">
+<meta name="author" content="于义航 David Yu">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://claworld.club/read/workbuddy/">
+<meta property="og:title" content="我把“不答哥”装进 WorkBuddy，顺手让他拆了我的账号 · David Yu">
+<meta property="og:description" content="首次唤醒没有按预想工作，换成一个明确任务以后发生了什么？">
+<meta property="og:image" content="https://claworld.club/media/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../fish.svg"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../studio.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "我把“不答哥”装进 WorkBuddy，顺手让他拆了我的账号", "description": "首次唤醒没有按预想工作，换成一个明确任务以后发生了什么？", "inLanguage": "zh-CN", "author": {"@type": "Person", "name": "于义航", "url": "https://claworld.club/"}, "url": "https://claworld.club/read/workbuddy/"}</script>
+</head><body class="online-essay">
+<header class="mast"><div class="wrap bar"><a class="brand" href="../../"><img src="../../fish.svg" alt="">davidyu<span>.</span></a><nav><a href="../../#work">作品</a><a href="../../#library">文章</a><a href="../../resume.html">简历</a><a href="../../#contact">联系我</a></nav></div></header>
+<main class="wrap"><article class="page"><a class="back" href="../../#library">← 全部文章</a><h1>我把“不答哥”装进 WorkBuddy，顺手让他拆了我的账号</h1>
+<div class="meta">David 小鱼　·　自家的鱼鱼 · AI 实操 · 约 4 分钟</div><div class="article-links"><a href="https://github.com/David0936/budage-skill">不答哥 Skill ↗</a><a href="https://github.com/David0936/David0936/blob/main/writing/workbuddy.md">GitHub 版 ↗</a></div>
+<div class="prose"><blockquote>
+<p>2026 年 9 月 3 日，我用自己的 WorkBuddy 账号完整测试了安装、唤醒、账号定位和报告生成。成功的步骤我写清楚，失败的地方也原样保留。</p>
+</blockquote>
+<h2>先说结论</h2>
+<p>客户只用 WorkBuddy 时，我会陪他在同一个窗口里走完这四步。</p>
+<ol>
+<li>在 WorkBuddy 里进入「查找技能」</li>
+<li>把 GitHub 仓库和安装要求直接发给 Agent</li>
+<li>等待它完成安装，并检查路径、文件数量和依赖</li>
+<li>用「【不答哥】＋具体任务」提问</li>
+<li>先拿 Markdown 版账号诊断，核对后再要求生成 PDF</li>
+</ol>
+<p>本次实测还发现两个重要问题。</p>
+<ul>
+<li>仓库全量当时约 232MB，普通下载很慢。WorkBuddy 最终使用部分克隆和稀疏检出，只拉取核心文本。</li>
+<li>Agent 在某个任务里复制了 Skill 文件，不一定等于 Skill 已永久注册到账号的「我安装的」技能库。新任务可能使用隔离环境。因此，安装任务先不要删除。跨任务稳定使用时，优先通过个人技能库上传安装。</li>
+</ul>
+<h2>第一步 · 找到 WorkBuddy 的技能入口</h2>
+<p>进入 WorkBuddy，点击左侧「专家·技能·连接器」，选择「技能」，再点「添加技能」。</p>
+<p>你会看到「查找技能」「上传技能」「创建技能」三个入口。</p>
+<p>如果选择上传，文件夹或 ZIP 的根目录必须包含 <code>SKILL.md</code>。但本次自动化测试中，文件选择后没有出现可靠的账号级安装回执，所以我改用「查找技能」让 WorkBuddy 自己安装。</p>
+<h2>第二步 · 让 WorkBuddy 自动安装</h2>
+<p>点击「查找技能」，WorkBuddy 会打开一个新任务。</p>
+<p>我把这条安装要求发给了 WorkBuddy。</p>
+<pre><code class="language-text">请从 David0936/budage-skill 公开仓库查找并自动安装“不答哥”Skill。只安装公开仓库内容，不读取或上传任何隐藏授权文件。请自动检查它需要的 PDF 设计依赖。全部完成后，明确告诉我安装路径、文件数量和唤醒词。
+</code></pre>
+<p>安装过程中可能会看到网络重试、下载超时或「继续处理任务过程」。不要反复新开任务，留在当前任务继续即可。</p>
+<p>等它跑完，我逐项核对了安装结果。</p>
+<ul>
+<li>不答哥 Skill，35 个核心文本文件</li>
+<li>安装位置，WorkBuddy 的技能目录</li>
+<li>PDF 排版依赖，<code>huashu-design</code></li>
+<li>大视频和原始 PDF 语料未下载，不影响核心方法运行</li>
+</ul>
+<h2>第三步 · 先做一次最小唤醒测试</h2>
+<p>我新建了一个任务，先单独试了一次唤醒词。</p>
+<pre><code class="language-text">【不答哥】
+</code></pre>
+<p>按这套 Skill 的设计，第一次唤醒时应该能选两种模式。</p>
+<ul>
+<li><code>1｜引导对话</code>，一次问一个问题，适合不知道怎么表达的人</li>
+<li><code>2｜自由对话</code>，直接问定位、内容、流量、变现或心态问题</li>
+</ul>
+<p>但真实测试第一次只收到普通寒暄，说明 WorkBuddy 没有按 Skill 的首次协议执行。</p>
+<p>安装全部完成后再次测试，WorkBuddy 能结合上下文回答，但仍未稳定出现二选一。</p>
+<p>所以，WorkBuddy 当前更稳的用法是，不要只喊名字，直接发送「唤醒词＋具体任务」。</p>
+<h2>第四步 · 用四块信息提问</h2>
+<p>我把问题拆成四块，少填一块，报告就容易跑偏。</p>
+<ol>
+<li>我是谁，包括职业、经历、成绩</li>
+<li>账号现状，包括粉丝、内容、代表数据</li>
+<li>我要去哪，包括想被谁记住、想服务谁</li>
+<li>要交付什么，包括定位、简介、内容支柱、选题、行动</li>
+</ol>
+<h3>提问模板</h3>
+<pre><code class="language-text">【不答哥】请根据这些资料做账号诊断
+
+我是谁（职业／经历／成绩）
+账号现状（粉丝数／内容类型／代表播放数据）
+目标（我想成为谁、服务谁、最终做什么）
+
+请输出
+1. 一句话定位
+2. 主页名称与简介
+3. 三条内容支柱
+4. 十个首发选题
+5. 今天就能做的动作
+</code></pre>
+<p>我的实测提问里，填入了作者网名、职业经历、已公开的项目成果、跨界背景和内容经验，也如实描述了账号内容混杂的现状。公开使用这份模板时，个人履历和账号数据请替换成自己的已核实信息。</p>
+<h2>第五步 · 检查账号分析报告是不是“真判断”</h2>
+<p>只把简介换个说法，当然算不上诊断。我会拿四个问题检查这份报告。</p>
+<ul>
+<li>你最稀缺的证据是什么</li>
+<li>哪些内容该砍</li>
+<li>你的主战场是什么</li>
+<li>下一条具体发什么</li>
+</ul>
+<p>轮到自己的账号，WorkBuddy 把重点放在了工厂经历上。</p>
+<blockquote>
+<p>把真实工厂的 AI 项目、跨界背景和内容经验放在一起，这个组合最能说明我是谁。</p>
+</blockquote>
+<h3>一句话定位</h3>
+<blockquote>
+<p>在工厂做产品，讲 AI 怎么从 PPT 走到生产线。</p>
+</blockquote>
+<h3>三个内容方向</h3>
+<ol>
+<li>工厂 AI 落地实证</li>
+<li>从其他专业到 AI 的跨界成长</li>
+<li>AI 产品经理的一线观察</li>
+</ol>
+<h3>第一篇可以怎么写</h3>
+<blockquote>
+<p>我把真实工厂里的 AI 项目，做成了普通人看得懂的内容。</p>
+</blockquote>
+<p>我先在聊天中核对职业、项目、数字和经历，确认无误后才让它生成文件。</p>
+<pre><code class="language-text">事实和判断已经确认。请把以上内容整理成正式账号分析报告，保留一句话定位、主页简介、三条内容支柱、十个选题和七天行动计划。先给预览，再生成适合手机阅读的 PDF。
+</code></pre>
+<h2>最后 · 记住这条提问原则</h2>
+<p>如果只丢过去一句含糊的话，得到的多半也是泛泛的建议。</p>
+<blockquote>
+<p>不答哥，帮我看看账号。</p>
+</blockquote>
+<p>换成一件今天就能做的事，答案就具体了。</p>
+<blockquote>
+<p>【不答哥】这是我是谁，这是账号现在怎样，这是我想去的地方。请给我一个明确判断、一个可复制的主页方案，以及今天就能发出的第一条内容。</p>
+</blockquote>
+<p>AI 不怕问题长，怕的是你把真正的问题藏起来。</p></div>
+<div class="after"><div class="label">下一篇</div><a class="pick" href="../cic/"><b>关娜西把行李拎去了尔湾</b><span>↗</span></a>
+<div class="bottom-nav"><a href="../../#library">← 文章目录</a><a href="../../">返回首页 ↑</a></div></div>
+</article></main></body></html>

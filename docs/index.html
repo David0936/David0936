@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-CN" data-public>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf9f4">
+<meta name="color-scheme" content="light">
+<meta name="description" content="于义航，David 小鱼。中集安瑞科数字化产品主管、Claworld 创始人。这里收录国企制造业项目、个人产品、AI 实操教程和人物文章。">
+<link rel="canonical" href="https://claworld.club/">
+<meta name="author" content="于义航 David Yu">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://claworld.club/">
+<meta property="og:title" content="于义航 · David Yu / David 小鱼">
+<meta property="og:description" content="中集安瑞科数字化产品主管，Claworld 创始人。三维工厂、个人产品、实操教程与人物写作。">
+<meta property="og:image" content="https://claworld.club/media/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "于义航", "alternateName": ["David Yu", "David 小鱼", "davidyu"], "url": "https://claworld.club/", "jobTitle": "数字化产品主管", "worksFor": {"@type": "Organization", "name": "中集安瑞科"}, "sameAs": ["https://github.com/David0936", "https://x.com/shark1996_", "https://www.youtube.com/@Singularity2026", "https://xhslink.com/m/6WBQosGc8F6"]}}</script>
+<title>David Yu · 于义航 / David 小鱼</title>
+<link rel="icon" href="fish.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="studio.css">
+<script defer src="articles.js"></script>
+<script defer src="bay.js"></script>
+<script defer src="site.js"></script>
+<script defer src="studio.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">跳到内容</a>
+<header class="mast"><div class="wrap bar">
+<a class="brand" href="#home" aria-label="davidyu 首页"><img src="fish.svg" alt="" width="44" height="32">davidyu<span>.</span></a>
+<nav aria-label="主导航"><a href="#work">作品</a><a href="#library">文章</a><a href="#about">履历</a><a class="contact" href="#contact">联系我 <span>↗</span></a></nav>
+</div><div id="progress"></div></header>
+<main id="content" tabindex="-1">
+<div id="homepage">
+<section id="home" class="wrap hero">
+<div class="welcome">
+<div class="eyebrow"><i></i>于义航　<span>/</span>　DAVID 小鱼</div>
+<h1>David Yu<em>.</em></h1>
+<p class="positions">中集安瑞科 · 数字化产品主管<br>Claworld 创始人</p>
+<p class="summary">白天，我把工厂搬进浏览器。工作之余，给 AI 造了一间像素办公室，也写那些让我好奇的人。</p>
+<div class="tags" aria-label="我的标签"><a href="#work/industry">国企制造业</a><a href="#work/maker">独立开发</a><a href="#work/people">人物写作</a><a href="resume.html#studies">USC 硕士</a></div>
+<div class="actions"><a class="primary" href="#work">看我的作品 <span>↓</span></a><a class="arrow" href="resume.html">个人简历 ↗</a></div>
+</div>
+<div class="stage">
+<div class="bay pane" id="ocean">
+<canvas id="sky" width="240" height="182" role="button" tabindex="0" aria-label="让小鱼跳起来，暂停时切换昼夜"></canvas>
+<button id="dusk" aria-label="切换到夜晚" aria-pressed="false"><span>☾</span> 夜晚</button>
+<button class="surprise" type="button" id="random" title="随机打开一篇文章"><span aria-hidden="true">⚄</span> 随机读一篇</button>
+</div>
+<div class="pane cinema" id="cinema" hidden>
+<video id="film" muted loop playsinline preload="none" poster="media/tank-00.jpg" data-video="media/factory.mp4" aria-label="30 秒储罐工厂三维漫游"></video>
+<div class="filmUi">
+<div class="eyebrow"><i></i>工厂漫游　/　<span id="timestamp">00:00</span></div>
+<div class="filmTitle"><a href="media/factory.html" target="_blank" rel="noopener"><b id="filmName">从山谷入厂</b> ↗</a></div>
+<div class="chapters" aria-label="切换影片章节">
+<button data-sec="0">厂区</button><button data-sec="5">产线</button><button data-sec="10">车间</button><button data-sec="14">套合</button><button data-sec="22">拆解</button></div>
+<input type="range" id="seek" min="0" max="30" step=".1" value="0" aria-label="工厂影片进度">
+</div></div>
+<div class="pane bookcase" id="desk" hidden>
+<div class="top-book"><span><b id="total"></b> 篇</span><a href="#library">打开文集 ↗</a></div>
+<div class="desk-copy"><div id="desk-channel"></div><a id="desk-title" href="#post/tank"></a></div>
+<div><div id="spines" aria-label="每条书脊对应一篇文章"></div>
+<div id="desk-step"><button aria-label="上一篇" data-step="-1">←</button><span id="desk-no"></span><button aria-label="下一篇" data-step="1">→</button><a id="desk-go" href="#post/tank">阅读这篇 ↗</a></div></div>
+</div>
+<div class="switcher"><div class="scenes" aria-label="选择首页画面"><button aria-controls="ocean" aria-pressed="true" data-scene="ocean">像素海湾</button><button data-scene="cinema" aria-controls="cinema" aria-pressed="false">工厂放映室</button><button data-scene="desk" aria-controls="desk" aria-pressed="false">小鱼的书架</button></div>
+<button type="button" id="pause" aria-label="暂停动态效果" title="暂停动态效果">Ⅱ</button></div>
+</div></section>
+<section id="work" class="wrap band">
+<div class="section-head"><div><div class="label">01 / WORK</div><h2>我在做的事</h2></div><a class="arrow" href="https://github.com/David0936?tab=repositories" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+<div id="lanes" aria-label="按方向查看作品">
+<a data-lane="all" href="#work">精选</a><a data-lane="industry" href="#work/industry">国企制造业</a><a data-lane="maker" href="#work/maker">个人产品</a><a data-lane="learn" href="#work/learn">实操教程</a><a data-lane="people" href="#work/people">人物写作</a>
+</div>
+<div class="lane-note" id="lane-note" hidden></div>
+<div class="projects">
+<article class="project feature" data-groups="industry" data-key="tank">
+<a class="cover live" href="media/factory.html" target="_blank" rel="noopener"><video data-video="media/factory.mp4" muted loop playsinline preload="none" poster="media/tank-00.jpg" aria-label="储罐工厂三维漫游"></video><span>进工厂漫游 ↗</span></a>
+<div class="kicker">国企制造业　/　工业数字孪生</div>
+<h3><a href="media/factory.html" target="_blank" rel="noopener">一座能走进去的工厂</a></h3>
+<p>掀开屋顶，跟着一只储罐走完生产线。停在套合工位，猜猜往前走的是内胆，还是外筒？</p>
+<div class="links"><a href="#post/tank">读制作手记 ↗</a><a href="media/factory.html#parts" target="_blank" rel="noopener">拆开储罐 ↗</a><a href="media/factory.mp4" target="_blank" rel="noopener">看片 ↗</a></div>
+</article>
+<article class="project feature" data-groups="maker" data-key="design">
+<button class="cover office" id="go-office" aria-label="切换龙虾的工位"><img src="media/office.png" alt="Claworld 像素办公室"><img class="lobster" src="media/lobster.png" alt=""><span id="office-label">让龙虾去上班 →</span></button>
+<div class="kicker">个人产品　/　Claworld Desktop</div>
+<h3><a href="https://github.com/David0936/claworld-desktop" target="_blank" rel="noreferrer">给 AI 一间像素办公室</a></h3>
+<p>智能体各有自己的工位。打开房间，就看见谁在写代码、谁在等任务。点一下画面，试试给龙虾换个位置。</p>
+<div class="links"><a href="https://github.com/David0936/claworld-desktop" target="_blank" rel="noreferrer">桌面版 ↗</a><a href="https://github.com/David0936/claworld-3D-office" target="_blank" rel="noreferrer">三维版 ↗</a><a href="#post/design">设计手记 ↗</a></div>
+</article>
+<article class="project" data-groups="industry learn" data-key="construction">
+<a class="cover type-cover building-cover" href="#post/construction"><small>三千多张照片　/　一个长镜头</small>
+ <svg viewBox="0 0 360 220" aria-hidden="true" fill="none" stroke="#64908d" stroke-width="1.9">
+ <path stroke-width="1" d="M-4 141L69 98 93 112 150 49 205 112 261 70 307 99 360 54V220H-4Z" fill="#bdd6c8" stroke="none"/>
+ <path d="M5 210L137 138 365 147M208 220L311 160 366 164M0 215H348" />
+ <g class="truss"><path d="M103 192v-68l62-33 117 25v75l-64 25v-68L103 124m115 24l64-32M165 91v63l117 37M103 192l62-38"/>
+ <path d="M303 153V35h14v118m-14-23l14-20-14-20 14-20-14-20m-111-7h179M192 36h176M215 35l91-26 44 26M306 9v28m-72 5v35"/></g></svg><b>16.8 <span>秒</span></b><i>↗</i></a>
+<div class="kicker">国企制造业　/　现场影像</div>
+<h3><a href="#post/construction">三千多张照片，16.8 秒</a></h3>
+<p>施工照的机位每天都变。第一次按日期播放，厂房没动，山却跑了。我试着用三维模型把镜头接回航拍。</p>
+<div class="links"><a href="#post/ppt">01 申报与动图</a><a href="#post/construction">02 模型与实拍</a><a href="#post/voice">03 歌与旁白</a></div>
+</article>
+<article class="project" data-groups="maker learn" data-key="product-film">
+<button class="cover product" id="storyboard" aria-label="切换下一个扫地机历史镜头"><video muted loop playsinline preload="none" poster="media/sweep.jpg" data-video="media/sweep.mp4" aria-label="从扫帚到手推清扫器和马车吸尘机"></video><div class="sweepType"><small>SCALE MAP　01</small><b id="sweepYear">古代</b><strong id="sweepCaption">先有一把扫帚</strong></div><span>下一镜 →</span></button>
+<div class="kicker">个人产品　/　Scale Map</div>
+<h3><a href="#post/product-film">从一粒灰尘开始讲产品</a></h3>
+<p>人类想偷个懒，花了一百六十年。我把扫地机器人的来路写成长文，又把长文拆成一支科普短片。</p>
+<div class="links"><a href="#post/vacuum">产品故事 ↗</a><a href="#post/product-film">制作过程 ↗</a><a href="https://github.com/David0936/scale-map" target="_blank" rel="noreferrer">源代码 ↗</a></div>
+</article>
+<article class="project feature" data-groups="learn industry" data-key="ppt">
+<a class="cover drawing" href="#post/ppt" aria-label="读工厂 PPT 教程"><div id="pipeDemo" aria-hidden="true"></div><span>看管线动起来 ↗</span></a>
+<div class="kicker">实操教程　/　工厂手记</div><h3><a href="#post/ppt">怎么把一张工艺图讲清楚？</a></h3>
+<p>静态图上，管线交叉到一起。分两次点亮，让气流沿着管线往前走，再把动画放进可以继续改的 PPT。</p>
+<div class="links"><a href="#post/ppt">读完整教程 ↗</a><a href="#work/learn">更多实操 →</a></div>
+</article>
+<article class="project feature" data-groups="people" data-key="cic">
+<a class="cover type-cover cic" href="#post/cic"><small>关娜西　/　CIC</small><b>把手艺带走<span>，</span><br>从头再来。</b><i aria-hidden="true">↗</i></a>
+<div class="kicker">人物写作　/　自家的鱼鱼</div><h3><a href="#post/cic">她把行李拎去了尔湾</a></h3>
+<p>关娜西做了很多年手艺，后来换了一个国家，重新经营自己的账号。那些头衔放下以后，还能带走什么？</p>
+<div class="links"><a href="#post/cic">人物故事 ↗</a><a href="https://github.com/David0936/cic-skill" target="_blank" rel="noreferrer">人物思维 Skill ↗</a></div>
+</article>
+<article class="project" data-groups="people maker" data-key="levels">
+<a class="cover type-cover levels" href="#post/levels"><small>PIETER LEVELS</small><b>一个人<span>，</span><br>开几家公司？</b><i aria-hidden="true">↗</i></a>
+<div class="kicker">人物写作　/　独立开发</div><h3><a href="#post/levels">一个人的产品组合</a></h3>
+<p>从城市信息表到远程招聘网站，Pieter Levels 怎么从每天遇到的一个小麻烦里，找出一个产品的起点？</p>
+<div class="links"><a href="#post/levels">读人物长文 ↗</a><a href="#post/selling">我做产品的定价笔记 ↗</a></div>
+</article>
+<article class="project" data-groups="learn maker" data-key="wechat">
+<a class="cover type-cover essay" href="#post/wechat"><small>MARKDOWN　→　微信</small><b>第一篇文章<span>，</span><br>从哪开始？</b><i aria-hidden="true">↗</i></a>
+<div class="kicker">实操教程　/　公众号</div><h3><a href="#post/wechat">我的公众号写作流程</a></h3><p>选题、起稿、改标题、做封面，一直写到能直接粘进公众号编辑器。附上我自己用的排版工具。</p>
+<div class="links"><a href="#post/wechat">读完整教程 ↗</a><a href="https://david0936.github.io/claworld-wechat-article/" target="_blank" rel="noreferrer">在线排版 ↗</a></div>
+</article>
+</div>
+<div id="extra-stories"></div>
+<details id="tools"><summary>更多工具与开源项目 <span id="toolcount"></span></summary><div id="tool-list"></div></details>
+</section>
+<section id="writing" class="wrap band">
+<div class="section-head"><div><div class="label">02 / WRITING</div><h2>小鱼的书桌</h2></div><a class="arrow" href="#library">全部文章 <span id="total2"></span> ↗</a></div>
+<div class="writing-grid"><div><p class="intro">两个公众号，一张书桌。<br>一边写人，一边记下动手做事的过程。</p><div id="channels"></div></div>
+<div id="editors"><a class="pick" href="read/tank/"><b>用 AI 做完一座工厂，我最想给你看的，是那个没动的罐子</b></a><a class="pick" href="read/construction/"><b>有三千多张施工照，我怎么让工厂在 16.8 秒里长出来？</b></a><a class="pick" href="read/voice/"><b>我把工厂宣传片做成了男女对唱，又用 MiniMax 试了两版旁白</b></a><a class="pick" href="read/design/"><b>龙虾星球的品牌设计，我为什么打回了第一版？</b></a><a class="pick" href="read/selling/"><b>为什么个人产品收几块钱也难，企业却愿意买单？</b></a></div></div></section>
+<section id="about" class="wrap band split">
+<div><div class="label">03 / ABOUT</div><h2>于义航</h2><p class="byline">David Yu · 深圳</p><div class="links"><a href="resume.html">在线简历 ↗</a><a href="david-yu.pdf" download="于义航-David-Yu.pdf">PDF 下载 ↓</a></div><div class="passport"><img src="fish.svg" alt=""><span>天津　→　丹麦　→　洛杉矶<br>尔湾　→　深圳　⇄　马来西亚</span></div></div>
+<div><div class="timeline">
+<div><small>过去</small><div><h3>一边读图纸，一边办媒体</h3><p>在南加州大学读硕士时，我还在做留学生媒体「LA 侦查鸭」。毕业后去尔湾做结构模型，回深圳后又到马来西亚的数据中心驻场。几千张现场照片，成了我给同事写工具的起点。</p></div></div>
+<div><small>现在</small><div><h3>把工厂里的经验做成产品</h3><p>我在中集安瑞科科创孵化研究院做数字化产品主管，也在经营自己的 AI 产品 Claworld。写人物时，我最想弄清的是，当时有好几条路，他为什么偏偏选了这一条？</p></div></div>
+<div><small>未来</small><div><h3>让工厂也能回答问题</h3><p>我想把这两件事接起来。走进三维车间，点一下储罐，问一句「这一步为什么要停？」画面就停在那个工位，旁边展开对应的图纸和记录。</p></div></div>
+</div>
+<details id="cv"><summary>展开工作与教育经历</summary>
+<dl><dt>2025.04 至今</dt><dd><b>中集安瑞科 · 科创孵化研究院</b><br>数字化产品主管，深圳</dd>
+<dt>2023.12 — 2025.03</dt><dd><b>深圳中集建筑设计院</b><br>BIM 助理工程师，深圳、马来西亚</dd>
+<dt>2022.07 — 2023.03</dt><dd><b>NIC Structural Engineering Consultants</b><br>BIM 结构工程师，美国尔湾</dd>
+<dt>2019.10 — 2022.05</dt><dd><b>LA 侦查鸭</b><br>留学生媒体创始人、主编，洛杉矶</dd>
+<dt>2022</dt><dd><b>南加州大学 USC</b><br>理学硕士，建筑设计与施工技术方向</dd>
+<dt>2019</dt><dd><b>VIA University College · 天津城建大学</b><br>建筑设计与施工技术、工程管理</dd></dl></details></div></section>
+<section id="contact" class="band sea"><div class="wrap">
+<div class="label">04 / WORK WITH ME</div><h2>可以一起做什么？</h2>
+<div class="jobs">
+<a href="#post/tank"><b>工业三维演示 ↗</b><p>把图纸、工艺和现场资料做成销售能演示、客户能自己拆开的三维模型。</p></a>
+<a href="#post/workbuddy"><b>AI 工作流开发 ↗</b><p>把一个反复要做的任务拆成步骤，做成团队能复用的工具。</p></a>
+<a href="#post/voice"><b>技术内容与影像 ↗</b><p>从一线访谈和实拍里找故事，把复杂产品讲成一篇文章、一支片子。</p></a>
+</div>
+<p class="invite">想聊合作，欢迎在小红书或 X 私信我。带上一个最想解决的问题就好。</p>
+<div class="social">
+<a href="https://xhslink.com/m/6WBQosGc8F6" target="_blank" rel="noreferrer">小红书 · David小鱼 ↗</a>
+<a href="https://x.com/shark1996_" target="_blank" rel="noreferrer">X · @Shark1996_ ↗</a>
+<a href="https://www.youtube.com/@Singularity2026" target="_blank" rel="noreferrer">YouTube · @Singularity2026 ↗</a>
+<a href="https://github.com/David0936" target="_blank" rel="noreferrer">GitHub · David0936 ↗</a></div>
+<div class="weixin">微信搜公众号　<button data-copy="自家的鱼鱼" title="复制公众号名称">自家的鱼鱼 ⧉</button>　<button data-copy="Claworld" title="复制公众号名称">Claworld ⧉</button><output id="copied"></output></div>
+</div></section>
+</div>
+<section id="archive" class="wrap" hidden>
+<div class="label">WRITING / 精选文集</div>
+<h1>小鱼的书桌</h1>
+<p id="stats"></p>
+<div class="shelves" id="shelves" aria-label="按方向浏览"></div>
+<div class="searchline"><input type="search" id="search" placeholder="搜文章标题、人物、正文或项目 …" aria-label="全文搜索"><select aria-label="按主题筛选" id="topic"><option value="">全部主题</option></select><select aria-label="排序" id="order"><option value="new">最近修改</option><option value="old">最早修改</option><option value="short">短文优先</option><option value="long">长文优先</option></select></div>
+<div class="filters" id="filters" aria-label="按来源筛选"></div>
+<div class="results-head"><span id="result-count" aria-live="polite"></span><button id="clear">重置筛选</button></div>
+<div id="results"></div>
+<div id="pages"></div>
+</section>
+<section id="reader" class="wrap" hidden tabindex="-1"></section>
+<noscript><section class="wrap band"><h2>全部文章</h2><a class="pick" href="read/tank/"><b>用 AI 做完一座工厂，我最想给你看的，是那个没动的罐子</b></a><a class="pick" href="read/construction/"><b>有三千多张施工照，我怎么让工厂在 16.8 秒里长出来？</b></a><a class="pick" href="read/voice/"><b>我把工厂宣传片做成了男女对唱，又用 MiniMax 试了两版旁白</b></a><a class="pick" href="read/design/"><b>龙虾星球的品牌设计，我为什么打回了第一版？</b></a><a class="pick" href="read/selling/"><b>为什么个人产品收几块钱也难，企业却愿意买单？</b></a><a class="pick" href="read/vacuum/"><b>人类为了不扫地，接力了 160 年</b></a><a class="pick" href="read/ppt/"><b>我用 GPT 做了 26 页工厂申报 PPT，里面有 11 张动图</b></a><a class="pick" href="read/wechat/"><b>AI 公众号写作全流程｜从选题到排版、标题和封面</b></a><a class="pick" href="read/product-film/"><b>从一粒灰尘开始，我用代码做了一支 60 秒产品短片</b></a><a class="pick" href="read/workbuddy/"><b>我把“不答哥”装进 WorkBuddy，顺手让他拆了我的账号</b></a><a class="pick" href="read/cic/"><b>关娜西把行李拎去了尔湾</b></a><a class="pick" href="read/levels/"><b>Pieter Levels 一个人，为什么能做这么多产品？</b></a></section></noscript>
+</main>
+<footer><div class="wrap"><span>© 2026 David Yu　/　David 小鱼</span><a href="#home">返回首页 ↑</a></div></footer>
+</body>
+</html>
