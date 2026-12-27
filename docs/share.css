@@ -1,0 +1,17 @@
+.share-sheet{padding:0 17px 15px;width:min(92vw,430px,calc((100dvh - 145px)*.75 + 34px));max-height:97dvh;min-width:min(285px,92vw);border:0;border-radius:16px;background:var(--paper);color:var(--ink);overscroll-behavior:contain;box-shadow:0 25px 85px #071e3e40}
+.share-sheet::backdrop{background:#0c244cbc;backdrop-filter:blur(5px)}
+.share-sheet header,.share-actions{display:flex;justify-content:space-between;align-items:center}
+.share-sheet header{font-size:15px;height:49px}
+.share-sheet header button{font:27px/1 var(--sans);width:36px;height:36px;border-radius:100%;margin-right:-6px}
+.share-sheet header button:hover{background:#e8edf1;color:var(--blue)}
+.share-sheet img{width:100%;height:auto;box-shadow:0 0 0 1px #102e5323;border-radius:5px}
+.share-actions{gap:12px;padding:14px 0 9px;font-weight:600;font-size:15px}
+.share-actions>*{background:#123858;flex:1;color:white;line-height:42px;border-radius:25px;text-align:center}
+.share-actions button{color:#102e54;background:#e2edf5}
+.share-actions>*:hover{color:white;background:#1554a5}
+.share-sheet output{display:block;color:#455a72;font-size:12px;text-align:center}
+.share-sheet input{font:inherit;width:100%;padding:4px;color:var(--ink)}
+.share-sheet::backdrop,.share-sheet[open]{animation:show-card .18s ease-out}
+@keyframes show-card{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.share-sheet::backdrop,.share-sheet[open]{animation:none}}
+html:has(.share-sheet[open]){overflow:hidden}

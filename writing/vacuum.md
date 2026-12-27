@@ -1,4 +1,4 @@
-[← 文章目录](README.md)　/　个人产品　/　David 小鱼　·　约 9 分钟
+[← 文章目录](README.md)　/　个人产品　/　David 小鱼　·　约 9 分钟　/　[网页版 ↗](https://david0936.github.io/David0936/read/vacuum/)
 
 # 人类为了不扫地，接力了 160 年
 

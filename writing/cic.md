@@ -1,4 +1,4 @@
-[← 文章目录](README.md)　/　人物写作　/　David 小鱼　·　约 2 分钟
+[← 文章目录](README.md)　/　人物写作　/　David 小鱼　·　约 2 分钟　/　[网页版 ↗](https://david0936.github.io/David0936/read/cic/)
 
 # 关娜西把行李拎去了尔湾
 

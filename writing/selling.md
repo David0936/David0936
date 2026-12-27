@@ -1,4 +1,4 @@
-[← 文章目录](README.md)　/　个人产品　/　David 小鱼　·　约 6 分钟
+[← 文章目录](README.md)　/　个人产品　/　David 小鱼　·　约 6 分钟　/　[网页版 ↗](https://david0936.github.io/David0936/read/selling/)
 
 # 为什么个人产品收几块钱也难，企业却愿意买单？
 

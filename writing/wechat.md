@@ -1,4 +1,4 @@
-[← 文章目录](README.md)　/　实操教程　/　David 小鱼　·　约 5 分钟
+[← 文章目录](README.md)　/　实操教程　/　David 小鱼　·　约 5 分钟　/　[网页版 ↗](https://david0936.github.io/David0936/read/wechat/)
 
 # AI 公众号写作全流程｜从选题到排版、标题和封面
 

@@ -4,13 +4,13 @@
 
 I lead digital product work at CIMC Enric in Shenzhen and founded [Claworld](https://github.com/David0936/claworld-desktop). Friends call me 小鱼, or “little fish.”
 
-[中文主页](README.md) · [Project index](projects/README.md) · [Essays in Chinese](writing/README.md) · [Résumé in Chinese](assets/david-yu.pdf)
+[Portfolio ↗](https://david0936.github.io/David0936/) · [中文主页](README.md) · [Project index](projects/README.md) · [Essays in Chinese](writing/README.md) · [Résumé in Chinese](assets/david-yu.pdf)
 
 ## On the factory floor
 
 When I built an animation of two vessels fitting together, the question that mattered was which one had to stay still. An operator could spot the mistake in seconds. I wrote about [checking the motion against the real process](writing/tank.md) and [matching a 3D construction sequence to drone footage](writing/construction.md).
 
-[![An illustrative assembly sequence](assets/assembly.gif)](writing/tank.md)
+[![Explore the factory in 3D](assets/assembly.gif)](https://david0936.github.io/David0936/media/factory.html)
 
 ## Independent projects
 

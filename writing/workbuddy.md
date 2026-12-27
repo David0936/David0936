@@ -1,4 +1,4 @@
-[← 文章目录](README.md)　/　实操教程　/　David 小鱼　·　约 4 分钟
+[← 文章目录](README.md)　/　实操教程　/　David 小鱼　·　约 4 分钟　/　[网页版 ↗](https://david0936.github.io/David0936/read/workbuddy/)
 
 # 我把“不答哥”装进 WorkBuddy，顺手让他拆了我的账号
 

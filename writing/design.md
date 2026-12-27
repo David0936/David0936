@@ -1,4 +1,4 @@
-[← 文章目录](README.md)　/　个人产品　/　David 小鱼　·　约 3 分钟
+[← 文章目录](README.md)　/　个人产品　/　David 小鱼　·　约 3 分钟　/　[网页版 ↗](https://david0936.github.io/David0936/read/design/)
 
 # 龙虾星球的品牌设计，我为什么打回了第一版？
 

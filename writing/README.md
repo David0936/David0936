@@ -1,8 +1,8 @@
 # 小鱼的书桌
 
-[← 返回主页](../README.md)　·　[项目索引](../projects/README.md)　·　[简历 PDF](../assets/david-yu.pdf)
+[← 返回主页](../README.md)　·　[网站阅读](https://david0936.github.io/David0936/#library)　·　[项目索引](../projects/README.md)　·　[简历 PDF](../assets/david-yu.pdf)
 
-我写两个公众号。「自家的鱼鱼」写人的选择，「Claworld」记录把想法做成产品的过程。这里选了十二篇适合在 GitHub 上读的文章，有步骤的留步骤，有代码的附仓库。
+我写两个公众号。「自家的鱼鱼」写人的选择，「Claworld」记录把想法做成产品的过程。这里选了 12 篇适合在 GitHub 上读的文章，有步骤的留步骤，有代码的附仓库。
 
 ## 国企制造业
 

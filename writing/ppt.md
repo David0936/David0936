@@ -1,4 +1,4 @@
-[← 文章目录](README.md)　/　实操教程　/　David 小鱼　·　约 5 分钟
+[← 文章目录](README.md)　/　实操教程　/　David 小鱼　·　约 5 分钟　/　[网页版 ↗](https://david0936.github.io/David0936/read/ppt/)
 
 # 我用 GPT 做了 26 页工厂申报 PPT，里面有 11 张动图
 
