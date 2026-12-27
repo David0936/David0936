@@ -33,8 +33,7 @@ const tools=[
  ['空间与工业',[
   ['claworld-3d-factory','Claworld 3D Factory','把三维委托从询价、建模、渲染一直管到验收。','tank'],
   ['arung-valley-walk','喇荣漫游','用历史影像和公开高程数据，在浏览器里重建山谷与经堂。'],
-  ['bidding','投标工具箱','为投标准备工作整理的一组工具。'],
-  ['cimc-industry-hot','产业热点','汇总装备、物流和能源行业动态，编成精选与日报。']
+  ['bidding','中集易标 · 投标工具箱','中集数科出品，辅助梳理招标要求和整理投标文档。'],
  ]],
  ['创作与设计',[
   ['claworld-wechat-article','公众号排版工具','写 Markdown，换主题，复制到公众号编辑器。','wechat'],
@@ -54,15 +53,100 @@ const tools=[
  ]],
  ['信息与数据',[
   ['claworld-x-monitor','Claworld X Monitor','跟踪指定账号，把新动态翻译、整理后推送到飞书。'],
-  ['claworld-finance-news','财经新闻聚合','把分散在不同来源的财经新闻集中阅读。'],
   ['claworld-stock-monitor','行情监控','用机器人跟踪美股 K 线变化。'],
   ['claworld-fomo','Fomo 监测工作台','把多链信息筛选、历史回放和复盘放在同一处。']
  ]]
 ];
 el('toolcount').textContent=tools.reduce((n,t)=>n+t[1].length,0);
+// Project entry points
+const projectEntries={
+ "claworld-desktop": [
+  "Mac 本地运行",
+  "https://github.com/David0936/claworld-desktop/blob/main/README.md"
+ ],
+ "claworld-3D-office": [
+  "看效果图",
+  "https://github.com/David0936/claworld-3D-office/tree/main/renders"
+ ],
+ "claworld-lobster-king": [
+  "看像素原图",
+  "https://github.com/David0936/claworld-lobster-king/blob/master/room-bg.png"
+ ],
+ "claworld-VI": [
+  "品牌手册",
+  "https://github.com/David0936/claworld-VI/blob/main/design-system/README.md"
+ ],
+ "claworld-shop": [
+  "界面参考",
+  "https://github.com/David0936/claworld-shop/blob/main/DESIGN.md"
+ ],
+ "scale-map": [
+  "制作教程",
+  "https://github.com/David0936/scale-map/blob/main/docs/%E6%95%99%E7%A8%8B.md"
+ ],
+ "claworld-3d-factory": [
+  "安装说明",
+  "https://github.com/David0936/claworld-3d-factory/blob/main/README.md"
+ ],
+ "arung-valley-walk": [
+  "本地运行",
+  "https://github.com/David0936/arung-valley-walk/blob/main/README.md"
+ ],
+ "claworld-wechat-article": [
+  "在线排版",
+  "https://david0936.github.io/claworld-wechat-article/"
+ ],
+ "claworld-recording": [
+  "Mac 本地运行",
+  "https://github.com/David0936/claworld-recording/blob/main/README.md"
+ ],
+ "claworld-x-monitor": [
+  "看新闻雷达",
+  "https://claworld-invest-radar.vercel.app/news"
+ ],
+ "claworld-stock-monitor": [
+  "使用指南",
+  "https://github.com/David0936/claworld-stock-monitor/blob/main/docs/USAGE.md"
+ ],
+ "claworld-fomo": [
+  "安装说明",
+  "https://github.com/David0936/claworld-fomo/blob/main/AGENT_INSTALL.md"
+ ],
+ "cic-skill": [
+  "读 Skill",
+  "https://github.com/David0936/cic-skill/blob/main/SKILL.md"
+ ],
+ "budage-skill": [
+  "对话示例",
+  "https://github.com/David0936/budage-skill/blob/main/examples/demo-conversation.md"
+ ],
+ "enheng-skill": [
+  "读 Skill",
+  "https://github.com/David0936/enheng-skill/blob/main/SKILL.md"
+ ],
+ "lishanglong-storyteller": [
+  "读 Skill",
+  "https://github.com/David0936/lishanglong-storyteller/blob/main/SKILL.md"
+ ],
+ "lama": [
+  "阅读路线",
+  "https://github.com/David0936/lama/blob/main/00_%E5%AF%BC%E8%A7%88/%E5%A4%96%E6%9D%A5%E8%AF%BB%E8%80%85%E9%98%85%E8%AF%BB%E8%B7%AF%E7%BA%BF.md"
+ ],
+ "lama-mumtso": [
+  "使用指南",
+  "https://github.com/David0936/lama-mumtso/blob/main/docs/USAGE.md"
+ ]
+};
+const articleEntries={"design": "claworld-VI", "selling": "claworld-shop", "wechat": "claworld-wechat-article", "product-film": "scale-map", "workbuddy": "budage-skill", "cic": "cic-skill"};
+function projectAction(repo){
+ const entry=projectEntries[repo];
+ if(!entry)return '';
+ return '<a href="'+esc(entry[1])+'" target="_blank" rel="noopener noreferrer">'+esc(entry[0])+' ↗</a>';
+}
+// End project entry points
 function toolGroup(active=0){
  el('tool-list').innerHTML='<div class="filters tool-tabs">'+tools.map(([name,items],i)=>'<button data-set="'+i+'" aria-pressed="'+(active===i)+'">'+name+' <small>'+items.length+'</small></button>').join('')+'</div>'+
- tools[active][1].map(([repo,title,detail,id])=>'<div><div><h3>'+title+'</h3><p>'+detail+'</p></div><div class="links">'+(id&&index.has(id)?'<a href="#post/'+id+'">相关文章</a>':'')+'<a href="https://github.com/David0936/'+repo+'" target="_blank" rel="noreferrer">GitHub ↗</a></div></div>').join('');
+ tools[active][1].map(([repo,title,detail,id])=>'<div><div><h3>'+title+'</h3><p>'+detail+'</p></div><div class="links">'+projectAction(repo)+(id&&index.has(id)?'<a href="#post/'+id+'">相关文章</a>':'')+'<a href="https://github.com/David0936/'+repo+'" target="_blank" rel="noreferrer">GitHub ↗</a></div></div>').join('');
 }
 toolGroup();
 el('tool-list').onclick=e=>{const b=e.target.closest('[data-set]');if(!b)return;let idx=Number(b.dataset.set);toolGroup(idx);el('tool-list').querySelector('[aria-pressed=true]').focus({preventScroll:true})};
@@ -81,7 +165,7 @@ el('editors').innerHTML=featured.map(id=>{const a=index.get(id);return '<a class
 let source='',page=1,scrollHome=0,scrollLibrary=0,origin='#library',previous='',showing='';
 const pageSize=12;
 const siteTitle='David Yu · 于义航 / David 小鱼';
-const mainRoutes=['home','work','writing','about','contact','content'];
+const mainRoutes=['home','work','go-office','writing','about','contact','content'];
 const series=[['ppt','construction','voice'],['vacuum','product-film'],['leopold','report'],['axing','workbuddy','axing-notes'],['cic','cic-notes'],['codex','codex-guide'],['enheng','a9','back','enheng-notes'],['levels','cic'],['tony','tony-tech']];
 function jumpTop(y=0){window.scrollTo({top:y,behavior:'instant'})}
 function linkFromUI(){
@@ -127,7 +211,7 @@ function showArticle(a){
  let others=[...new Set([...(seq||[]),...articles.filter(b=>b.topic===a.topic).map(b=>b.id),...featured])].filter(id=>a.id!==id&&index.has(id)).slice(0,3);
  const trail=seq===series[0]?'<div class="series">'+(online?'工厂手记 ':'工厂手记 ')+seq.map((id,i)=>'<a href="#post/'+id+'" '+(id===a.id?'aria-current="page"':'')+'>0'+(i+1)+' '+['申报','影像','声音'][i]+'</a>').join('')+'</div>':'';
  const demo=a.id==='tank'?'<div class="resources"><a href="media/factory.html" target="_blank" rel="noopener">三维工厂漫游 ↗</a><a href="media/factory.html#parts" target="_blank" rel="noopener">储罐拆解 ↗</a><a href="media/factory.mp4" target="_blank" rel="noopener">看视频 ↗</a></div>':'';
- const sourceRow=online?'<div class="article-links"><a href="read/'+a.id+'/">单篇阅读 ↗</a><a href="https://github.com/David0936/David0936/blob/main/writing/'+a.id+'.md" rel="noopener noreferrer" target="_blank">GitHub 版 ↗</a><a href="https://github.com/David0936/'+a.repo+'" rel="noopener noreferrer" target="_blank">相关项目 ↗</a></div>':'';
+ const sourceRow=online?'<div class="article-links">'+projectAction(articleEntries[a.id])+'<a href="read/'+a.id+'/">单篇阅读 ↗</a><a href="https://github.com/David0936/David0936/blob/main/writing/'+a.id+'.md" rel="noopener noreferrer" target="_blank">GitHub 版 ↗</a><a href="https://github.com/David0936/'+a.repo+'" rel="noopener noreferrer" target="_blank">相关项目 ↗</a></div>':'';
  const back='<a class="back" href="'+esc(origin)+'">← '+(origin.startsWith('#library')?'返回文集':'返回首页')+'</a>';
  el('reader').innerHTML='<div class="reader-bar">'+back+'<div><button id="typeSize" aria-pressed="false">大字阅读</button><a href="#library">全部文章 ↗</a></div></div>'+
  '<article class="page"><div class="label">'+a.source+'　/　'+a.topic+'</div>'+trail+'<h1>'+esc(a.title)+'</h1><div class="meta">'+(online?'David 小鱼　·　':('本地稿件　·　'+a.date+' 修改　·　'))+'约 '+min(a)+' 分钟</div>'+demo+

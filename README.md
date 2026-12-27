@@ -31,7 +31,7 @@
 - [ClawCast Studio](https://github.com/David0936/claworld-recording) · 在 Mac 上录教程和产品演示。
 - [3D Factory](https://github.com/David0936/claworld-3d-factory) · 把三维项目从询价、建模到文件验收的步骤整理成工具。
 - [X Monitor](https://github.com/David0936/claworld-x-monitor) · 把关注账号的新动态翻译、整理，送到飞书。
-- [浏览项目索引 →](https://github.com/David0936/David0936/tree/main/projects)
+- [按用途查找项目 →](https://claworld.club/work/#github)　·　[浏览 GitHub 项目索引](https://github.com/David0936/David0936/tree/main/projects)
 
 </details>
 
