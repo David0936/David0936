@@ -1,6 +1,6 @@
 # 项目索引
 
-[← David Yu](../README.md)　·　[交互作品集 ↗](https://david0936.github.io/David0936/#work)　·　[读项目手记](../writing/README.md)　·　[个人简历](../assets/david-yu.pdf)
+[← David Yu](../README.md)　·　[交互作品集 ↗](https://claworld.club/#work)　·　[读项目手记](../writing/README.md)　·　[个人简历](../assets/david-yu.pdf)
 
 在厂里做产品，我要先弄明白工位上的人怎么干活。自己做工具，往往是因为一个动作重复了太多次。这里按这两条线整理项目，再把教程和人物写作放在后面。
 

@@ -1,4 +1,4 @@
-[← 文章目录](README.md)　/　国企制造业　/　David 小鱼　·　约 4 分钟　/　[网页版 ↗](https://david0936.github.io/David0936/read/voice/)
+[← 文章目录](README.md)　/　国企制造业　/　David 小鱼　·　约 4 分钟　/　[网页版 ↗](https://claworld.club/read/voice/)
 
 # 我把工厂宣传片做成了男女对唱，又用 MiniMax 试了两版旁白
 

@@ -1,4 +1,4 @@
-[← 文章目录](README.md)　/　国企制造业　/　David 小鱼　·　约 4 分钟　/　[网页版 ↗](https://david0936.github.io/David0936/read/construction/)
+[← 文章目录](README.md)　/　国企制造业　/　David 小鱼　·　约 4 分钟　/　[网页版 ↗](https://claworld.club/read/construction/)
 
 # 有三千多张施工照，我怎么让工厂在 16.8 秒里长出来？
 

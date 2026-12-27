@@ -1,4 +1,4 @@
-[← 文章目录](README.md)　/　实操教程　/　David 小鱼　·　约 6 分钟　/　[网页版 ↗](https://david0936.github.io/David0936/read/product-film/)
+[← 文章目录](README.md)　/　实操教程　/　David 小鱼　·　约 6 分钟　/　[网页版 ↗](https://claworld.club/read/product-film/)
 
 # 从一粒灰尘开始，我用代码做了一支 60 秒产品短片
 

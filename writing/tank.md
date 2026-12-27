@@ -1,4 +1,4 @@
-[← 文章目录](README.md)　/　国企制造业　/　David 小鱼　·　约 4 分钟　/　[网页版 ↗](https://david0936.github.io/David0936/read/tank/)
+[← 文章目录](README.md)　/　国企制造业　/　David 小鱼　·　约 4 分钟　/　[网页版 ↗](https://claworld.club/read/tank/)
 
 # 用 AI 做完一座工厂，我最想给你看的，是那个没动的罐子
 

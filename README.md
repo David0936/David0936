@@ -1,10 +1,10 @@
-[![David Yu · 于义航｜工业数字孪生、AI 产品与人物写作](https://raw.githubusercontent.com/David0936/David0936/main/assets/david-yu.gif)](https://david0936.github.io/David0936/)
+[![David Yu · 于义航｜工业数字孪生、AI 产品与人物写作](https://raw.githubusercontent.com/David0936/David0936/main/assets/david-yu.gif)](https://claworld.club/)
 
 我是**于义航**，朋友叫我 **David 小鱼**。在深圳做制造业数字化，工作之外和伙伴们一起做 [Claworld](https://github.com/David0936/claworld-desktop)。
 
 **中集安瑞科 · 数字化产品主管**　/　**Claworld 创始人**　/　**南加州大学理学硕士**
 
-[个人网站 ↗](https://david0936.github.io/David0936/)　·　[项目索引](https://github.com/David0936/David0936/tree/main/projects)　·　[文章目录](https://github.com/David0936/David0936/tree/main/writing)　·　[个人简历 PDF](https://github.com/David0936/David0936/blob/main/assets/david-yu.pdf)　·　[English](https://github.com/David0936/David0936/blob/main/README.en.md)
+[个人网站 ↗](https://claworld.club/)　·　[项目索引](https://github.com/David0936/David0936/tree/main/projects)　·　[文章目录](https://github.com/David0936/David0936/tree/main/writing)　·　[个人简历 PDF](https://github.com/David0936/David0936/blob/main/assets/david-yu.pdf)　·　[English](https://github.com/David0936/David0936/blob/main/README.en.md)
 
 ## 国企制造业　/　走进工厂
 
@@ -12,7 +12,7 @@
 
 [![点开制作手记，观察套合时哪只罐子在移动](https://raw.githubusercontent.com/David0936/David0936/main/assets/assembly.gif)](https://github.com/David0936/David0936/blob/main/writing/tank.md)
 
-[进入三维工厂 ↗](https://david0936.github.io/David0936/media/factory.html)　·　[那只没动的罐子](https://github.com/David0936/David0936/blob/main/writing/tank.md)　·　[三千多张施工照，16.8 秒](https://github.com/David0936/David0936/blob/main/writing/construction.md)　·　[工厂影片里的两版旁白](https://github.com/David0936/David0936/blob/main/writing/voice.md)
+[进入三维工厂 ↗](https://claworld.club/media/factory.html)　·　[那只没动的罐子](https://github.com/David0936/David0936/blob/main/writing/tank.md)　·　[三千多张施工照，16.8 秒](https://github.com/David0936/David0936/blob/main/writing/construction.md)　·　[工厂影片里的两版旁白](https://github.com/David0936/David0936/blob/main/writing/voice.md)
 
 ## 个人产品　/　从自己碰到的问题开始
 

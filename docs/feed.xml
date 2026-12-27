@@ -2,91 +2,91 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>David Yu · 小鱼的书桌</title>
-    <link>https://david0936.github.io/David0936/#library</link>
-    <atom:link href="https://david0936.github.io/David0936/feed.xml" rel="self" type="application/rss+xml" />
+    <link>https://claworld.club/#library</link>
+    <atom:link href="https://claworld.club/feed.xml" rel="self" type="application/rss+xml" />
     <description>于义航的工厂手记、独立产品、实操教程与人物写作。</description>
     <language>zh-CN</language>
     <item>
       <title>用 AI 做完一座工厂，我最想给你看的，是那个没动的罐子</title>
-      <link>https://david0936.github.io/David0936/read/tank/</link>
-      <guid isPermaLink="true">https://david0936.github.io/David0936/read/tank/</guid>
+      <link>https://claworld.club/read/tank/</link>
+      <guid isPermaLink="true">https://claworld.club/read/tank/</guid>
       <category>工厂现场</category>
       <description>拿两只纸筒试一试，最后的照片相同，中间的动作可以完全相反。</description>
     </item>
     <item>
       <title>有三千多张施工照，我怎么让工厂在 16.8 秒里长出来？</title>
-      <link>https://david0936.github.io/David0936/read/construction/</link>
-      <guid isPermaLink="true">https://david0936.github.io/David0936/read/construction/</guid>
+      <link>https://claworld.club/read/construction/</link>
+      <guid isPermaLink="true">https://claworld.club/read/construction/</guid>
       <category>工厂现场</category>
       <description>相机每天换地方，按日期拼完，山先跑了。怎么用三维模型接回真实航拍？</description>
     </item>
     <item>
       <title>我把工厂宣传片做成了男女对唱，又用 MiniMax 试了两版旁白</title>
-      <link>https://david0936.github.io/David0936/read/voice/</link>
-      <guid isPermaLink="true">https://david0936.github.io/David0936/read/voice/</guid>
+      <link>https://claworld.club/read/voice/</link>
+      <guid isPermaLink="true">https://claworld.club/read/voice/</guid>
       <category>工厂现场</category>
       <description>把两版旁白停在同一秒，听节奏怎样改变观众看到的画面。</description>
     </item>
     <item>
       <title>龙虾星球的品牌设计，我为什么打回了第一版？</title>
-      <link>https://david0936.github.io/David0936/read/design/</link>
-      <guid isPermaLink="true">https://david0936.github.io/David0936/read/design/</guid>
+      <link>https://claworld.club/read/design/</link>
+      <guid isPermaLink="true">https://claworld.club/read/design/</guid>
       <category>AI 实操</category>
       <description>一张参考图，模型学走了深色背景，我想要的却是版式。</description>
     </item>
     <item>
       <title>为什么个人产品收几块钱也难，企业却愿意买单？</title>
-      <link>https://david0936.github.io/David0936/read/selling/</link>
-      <guid isPermaLink="true">https://david0936.github.io/David0936/read/selling/</guid>
+      <link>https://claworld.club/read/selling/</link>
+      <guid isPermaLink="true">https://claworld.club/read/selling/</guid>
       <category>商业</category>
       <description>从一款 9.9 元的皮肤讲起，聊聊预算、信任和采购成本。</description>
     </item>
     <item>
       <title>人类为了不扫地，接力了 160 年</title>
-      <link>https://david0936.github.io/David0936/read/vacuum/</link>
-      <guid isPermaLink="true">https://david0936.github.io/David0936/read/vacuum/</guid>
+      <link>https://claworld.club/read/vacuum/</link>
+      <guid isPermaLink="true">https://claworld.club/read/vacuum/</guid>
       <category>科技</category>
       <description>地毯里的木屑、停在门外的马车和会捡袜子的机器人。</description>
     </item>
     <item>
       <title>我用 GPT 做了 26 页工厂申报 PPT，里面有 11 张动图</title>
-      <link>https://david0936.github.io/David0936/read/ppt/</link>
-      <guid isPermaLink="true">https://david0936.github.io/David0936/read/ppt/</guid>
+      <link>https://claworld.club/read/ppt/</link>
+      <guid isPermaLink="true">https://claworld.club/read/ppt/</guid>
       <category>工厂现场</category>
       <description>用编号核对材料，分两次点亮管线，把业务估算和实测分开写清。</description>
     </item>
     <item>
       <title>AI 公众号写作全流程｜从选题到排版、标题和封面</title>
-      <link>https://david0936.github.io/David0936/read/wechat/</link>
-      <guid isPermaLink="true">https://david0936.github.io/David0936/read/wechat/</guid>
+      <link>https://claworld.club/read/wechat/</link>
+      <guid isPermaLink="true">https://claworld.club/read/wechat/</guid>
       <category>AI 实操</category>
       <description>两个公众号如何分选题，从第一段口述，一直走到排版和封面。</description>
     </item>
     <item>
       <title>从一粒灰尘开始，我用代码做了一支 60 秒产品短片</title>
-      <link>https://david0936.github.io/David0936/read/product-film/</link>
-      <guid isPermaLink="true">https://david0936.github.io/David0936/read/product-film/</guid>
+      <link>https://claworld.club/read/product-film/</link>
+      <guid isPermaLink="true">https://claworld.club/read/product-film/</guid>
       <category>AI 实操</category>
       <description>从史料、镜头表到脚本，带着一个产品走一遍 Scale Map。</description>
     </item>
     <item>
       <title>我把“不答哥”装进 WorkBuddy，顺手让他拆了我的账号</title>
-      <link>https://david0936.github.io/David0936/read/workbuddy/</link>
-      <guid isPermaLink="true">https://david0936.github.io/David0936/read/workbuddy/</guid>
+      <link>https://claworld.club/read/workbuddy/</link>
+      <guid isPermaLink="true">https://claworld.club/read/workbuddy/</guid>
       <category>AI 实操</category>
       <description>首次唤醒没有按预想工作，换成一个明确任务以后发生了什么？</description>
     </item>
     <item>
       <title>关娜西把行李拎去了尔湾</title>
-      <link>https://david0936.github.io/David0936/read/cic/</link>
-      <guid isPermaLink="true">https://david0936.github.io/David0936/read/cic/</guid>
+      <link>https://claworld.club/read/cic/</link>
+      <guid isPermaLink="true">https://claworld.club/read/cic/</guid>
       <category>人物</category>
       <description>离开熟悉的工作室，重新做一个账号。一个手艺人能带走哪些东西？</description>
     </item>
     <item>
       <title>Pieter Levels 一个人，为什么能做这么多产品？</title>
-      <link>https://david0936.github.io/David0936/read/levels/</link>
-      <guid isPermaLink="true">https://david0936.github.io/David0936/read/levels/</guid>
+      <link>https://claworld.club/read/levels/</link>
+      <guid isPermaLink="true">https://claworld.club/read/levels/</guid>
       <category>人物</category>
       <description>从一张选城市的表格到远程招聘，上一件产品的用户正在找什么？</description>
     </item>

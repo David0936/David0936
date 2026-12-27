@@ -1,4 +1,4 @@
-[← 文章目录](README.md)　/　人物写作　/　David 小鱼　·　约 3 分钟　/　[网页版 ↗](https://david0936.github.io/David0936/read/levels/)
+[← 文章目录](README.md)　/　人物写作　/　David 小鱼　·　约 3 分钟　/　[网页版 ↗](https://claworld.club/read/levels/)
 
 # Pieter Levels 一个人，为什么能做这么多产品？
 
