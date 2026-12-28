@@ -1,16 +1,14 @@
-[![David Yu · digital twins, AI products, and writing](assets/david-yu.gif)](README.md)
+[![DAVID YU · AI products and writing](docs/media/cards/og-home.jpg)](README.md)
 
-# David Yu · 于义航
+# DAVID YU · 小鱼
 
-I lead digital product work at CIMC Enric in Shenzhen and founded [Claworld](https://github.com/David0936/claworld-desktop). Friends call me 小鱼, or “little fish.”
+I’m an AI product manager based in Shenzhen and the founder of [Claworld](https://github.com/David0936/claworld-desktop).
 
-[Portfolio ↗](https://claworld.club/) · [中文主页](README.md) · [Project index](projects/README.md) · [Essays in Chinese](writing/README.md) · [Résumé in Chinese](assets/david-yu.pdf)
+[Website](https://claworld.club/) · [中文主页](README.md) · [Project index](projects/README.md) · [Essays in Chinese](writing/README.md) · [Résumé in Chinese](assets/david-yu.pdf)
 
-## On the factory floor
+## 3D studies
 
-When I built an animation of two vessels fitting together, the question that mattered was which one had to stay still. An operator could spot the mistake in seconds. I wrote about [checking the motion against the real process](writing/tank.md) and [matching a 3D construction sequence to drone footage](writing/construction.md).
-
-[![Explore the factory in 3D](assets/assembly.gif)](https://claworld.club/media/factory.html)
+[Watch a 13-second walkthrough](https://claworld.club/media/factory.html#tour) or [rotate a simplified exterior study](https://claworld.club/media/factory.html#parts).
 
 ## Independent projects
 

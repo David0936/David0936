@@ -78,6 +78,6 @@ Photo AI 把这些步骤装进了一个用户看得懂的界面。后来做室�
 
 ---
 
-[相关项目 · 人物思维 Skill 总目录](https://github.com/David0936/persona-skill)　·　[下一篇 · 用 AI 做完一座工厂，我最想给你看的，是那个没动的罐子](tank.md)
+[相关项目 · 人物思维 Skill 总目录](https://github.com/David0936/persona-skill)　·　[下一篇 · 龙虾星球的品牌设计，我为什么打回了第一版？](design.md)
 
 [文章目录](README.md)　·　[回到主页](../README.md)

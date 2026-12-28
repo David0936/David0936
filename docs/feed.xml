@@ -1,10 +1,10 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>DAVID YU · 小鱼的书桌</title>
     <link>https://claworld.club/#library</link>
-    <atom:link href="https://claworld.club/feed.xml" rel="self" type="application/rss+xml" />
-    <description>小鱼的工厂手记、独立产品、实操教程与人物写作。</description>
+    <atom:link href="https://claworld.club/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>小鱼的独立产品、创作手记与人物写作。</description>
     <language>zh-CN</language>
     <item>
       <title>未来十年最重要的技能｜Dan Koe</title>
@@ -147,27 +147,6 @@
       <description>在香港一场活动的电梯里，我终于见到了嗯哼。眼前这个安静的大学生，和网上那一长串标签差得很远。</description>
     </item>
     <item>
-      <title>用 AI 做完一座工厂，我最想给你看的，是那个没动的罐子</title>
-      <link>https://claworld.club/read/tank/</link>
-      <guid isPermaLink="true">https://claworld.club/read/tank/</guid>
-      <category>工厂现场</category>
-      <description>拿两只纸筒试一试，最后的照片相同，中间的动作可以完全相反。</description>
-    </item>
-    <item>
-      <title>有三千多张施工照，我怎么让工厂在 16.8 秒里长出来？</title>
-      <link>https://claworld.club/read/construction/</link>
-      <guid isPermaLink="true">https://claworld.club/read/construction/</guid>
-      <category>工厂现场</category>
-      <description>相机每天换地方，按日期拼完，山先跑了。怎么用三维模型接回真实航拍？</description>
-    </item>
-    <item>
-      <title>我把工厂宣传片做成了男女对唱，又用 MiniMax 试了两版旁白</title>
-      <link>https://claworld.club/read/voice/</link>
-      <guid isPermaLink="true">https://claworld.club/read/voice/</guid>
-      <category>工厂现场</category>
-      <description>把两版旁白停在同一秒，听节奏怎样改变观众看到的画面。</description>
-    </item>
-    <item>
       <title>龙虾星球的品牌设计，我为什么打回了第一版？</title>
       <link>https://claworld.club/read/design/</link>
       <guid isPermaLink="true">https://claworld.club/read/design/</guid>
@@ -187,13 +166,6 @@
       <guid isPermaLink="true">https://claworld.club/read/vacuum/</guid>
       <category>科技</category>
       <description>地毯里的木屑、停在门外的马车和会捡袜子的机器人。</description>
-    </item>
-    <item>
-      <title>我用 GPT 做了 26 页工厂申报 PPT，里面有 11 张动图</title>
-      <link>https://claworld.club/read/ppt/</link>
-      <guid isPermaLink="true">https://claworld.club/read/ppt/</guid>
-      <category>工厂现场</category>
-      <description>用编号核对材料，分两次点亮管线，把业务估算和实测分开写清。</description>
     </item>
     <item>
       <title>AI 公众号写作全流程｜从选题到排版、标题和封面</title>

@@ -1,18 +1,14 @@
-[![David Yu · 于义航｜工业数字孪生、AI 产品与人物写作](https://raw.githubusercontent.com/David0936/David0936/main/assets/david-yu.gif)](https://claworld.club/)
+[![DAVID YU · 小鱼](docs/media/cards/og-home.jpg)](https://claworld.club/)
 
-我是**于义航**，朋友叫我 **David 小鱼**。在深圳做制造业数字化，工作之外和伙伴们一起做 [Claworld](https://github.com/David0936/claworld-desktop)。
+我是 **DAVID YU**，朋友叫我 **小鱼**。常驻深圳，在制造业做 AI 产品，工作之外和伙伴们一起做 [Claworld](https://github.com/David0936/claworld-desktop)。
 
-**中集安瑞科 · 数字化产品主管**　/　**Claworld 创始人**　/　**南加州大学理学硕士**
+**AI 数字化产品经理**　/　**Claworld 创始人**　/　**南加州大学理学硕士**
 
 [个人网站 ↗](https://claworld.club/)　·　[项目索引](https://github.com/David0936/David0936/tree/main/projects)　·　[文章目录](https://github.com/David0936/David0936/tree/main/writing)　·　[个人简历 PDF](https://github.com/David0936/David0936/blob/main/assets/david-yu.pdf)　·　[English](https://github.com/David0936/David0936/blob/main/README.en.md)
 
-## 国企制造业　/　走进工厂
+## 三维建模与渲染
 
-两只纸筒套在一起，既可以把小的推进去，也可以把大的套上来。做储罐装配动画时，我反复听现场师傅的讲解，想弄清楚一件事。**台车上托着的，到底是哪一只？**
-
-[![点开制作手记，观察套合时哪只罐子在移动](https://raw.githubusercontent.com/David0936/David0936/main/assets/assembly.gif)](https://github.com/David0936/David0936/blob/main/writing/tank.md)
-
-[进入三维工厂 ↗](https://claworld.club/media/factory.html)　·　[那只没动的罐子](https://github.com/David0936/David0936/blob/main/writing/tank.md)　·　[三千多张施工照，16.8 秒](https://github.com/David0936/David0936/blob/main/writing/construction.md)　·　[工厂影片里的两版旁白](https://github.com/David0936/David0936/blob/main/writing/voice.md)
+[工厂漫游选段](https://claworld.club/media/factory.html#tour)　·　[转动查看储罐外观](https://claworld.club/media/factory.html#parts)
 
 ## 个人产品　/　从自己碰到的问题开始
 
@@ -37,7 +33,6 @@
 
 ## 实操教程　/　可以跟着做
 
-- [我怎么把一张工艺图做成会动的 PPT](https://github.com/David0936/David0936/blob/main/writing/ppt.md)
 - [两个公众号，从选题、起稿到排版和封面](https://github.com/David0936/David0936/blob/main/writing/wechat.md)
 - [我怎么用代码做一支 60 秒产品短片](https://github.com/David0936/David0936/blob/main/writing/product-film.md)
 - [把「不答哥」装进 WorkBuddy，给自己的账号做诊断](https://github.com/David0936/David0936/blob/main/writing/workbuddy.md)
@@ -50,7 +45,7 @@
 
 ---
 
-从洛杉矶做留学生媒体，到尔湾做 BIM，再到马来西亚的数据中心，再回深圳做制造业数字化。接下来，我想让人点一下三维场景中的设备，就能问清楚它为什么要在这个工位停下来。
+从洛杉矶的留学生媒体，到尔湾的 BIM 建模，再到深圳和马来西亚的项目经历。现在我在深圳做制造业数字化。
 
 **公众号**　自家的鱼鱼 · Claworld<br>
 **联系我**　[小红书 · David小鱼](https://xhslink.com/m/6WBQosGc8F6)　/　[X · @Shark1996_](https://x.com/shark1996_)　/　[YouTube · @Singularity2026](https://www.youtube.com/@Singularity2026)

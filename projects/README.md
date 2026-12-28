@@ -2,21 +2,11 @@
 
 [← David Yu](../README.md)　·　[项目目录 ↗](https://claworld.club/work/)　·　[精选演示 ↗](https://claworld.club/#work)　·　[读项目手记](../writing/README.md)　·　[个人简历](../assets/david-yu.pdf)
 
-在厂里做产品，我要先弄明白工位上的人怎么干活。自己做工具，往往是因为一个动作重复了太多次。这里按这两条线整理项目，再把教程和人物写作放在后面。
+按主题浏览三维选段、个人产品、实操教程和人物写作。
 
-## 国企制造业
+## 三维选段
 
-我在中集安瑞科做数字化产品。以下是工作中的方法和经过整理的案例。
-
-- **工业数字孪生**　[从厂区鸟瞰走到套合工位](../writing/tank.md)，看看一只储罐怎样把模型、现场和讲解串起来。
-- **现场影像**　[让三维模型接回真实航拍](../writing/construction.md)，再[给同一段开场换两版旁白](../writing/voice.md)。
-- **业务汇报**　[把工艺流程画进 PPT](../writing/ppt.md)，用动画交代流向，用表格交代统计口径。
-
-下面是中集数科出品的投标工具。
-
-| 仓库 | 用来做什么 |
-| --- | --- |
-| [中集易标 · 投标工具箱](https://github.com/David0936/bidding) | 读招标材料、梳理响应要求，辅助整理和导出投标文档。 |
+[工厂漫游](https://claworld.club/media/factory.html#tour)　·　[储罐外观](https://claworld.club/media/factory.html#parts)
 
 ## 个人产品
 

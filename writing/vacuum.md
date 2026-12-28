@@ -167,6 +167,6 @@ Hess 想让灰尘被收进去。Bissell 夫妇让清扫器成了一门生意。B
 
 ---
 
-[相关项目 · Scale Map](https://github.com/David0936/scale-map)　·　[下一篇 · 我用 GPT 做了 26 页工厂申报 PPT，里面有 11 张动图](ppt.md)
+[相关项目 · Scale Map](https://github.com/David0936/scale-map)　·　[下一篇 · 从一粒灰尘开始，我用代码做了一支 60 秒产品短片](product-film.md)
 
 [文章目录](README.md)　·　[回到主页](../README.md)

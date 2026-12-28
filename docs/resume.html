@@ -4,7 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DAVID YU / 小鱼 · 履历</title>
-<meta name="description" content="DAVID YU / 小鱼的工作经历、独立项目与教育背景。">
+<meta name="description" content="小鱼，常驻深圳。中集安瑞科 AI 数字化产品经理、Claworld 创始人。工作经历、独立项目与教育背景。">
+<link rel="canonical" href="https://claworld.club/resume.html">
+<link rel="icon" href="assets/dy.svg" type="image/svg+xml">
 <style>
 @font-face{font-family:ArchivoLocal;src:url('assets/fonts/archivo.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
 :root{--navy:#0c223b;--navy-2:#163b5d;--paper:#f4f0e5;--paper-2:#faf8f1;--ink:#12283f;--muted:#5f6c73;--line:#c9c8bd;--amber:#f1a33a;--white:#fffdf7}
@@ -38,6 +40,11 @@ h1{margin:0;font-family:ArchivoLocal,"Helvetica Neue",sans-serif;font-size:clamp
 .section-label::first-line{color:var(--amber)}
 .section p{margin:0;color:#314758;font-size:15px;line-height:1.72}
 .intro p{max-width:760px;font-size:17px;line-height:1.75;color:var(--ink)}
+.book-link{font-weight:600;text-decoration:underline;text-underline-offset:.18em;text-decoration-color:var(--amber)}
+.school-media .job-head{margin-bottom:.3em}
+.job h3,.section p{text-wrap:pretty;overflow-wrap:anywhere}
+.section-label{color:#234d6c;font-size:13px}
+.section-label::first-line{color:inherit}
 .job+.job{margin-top:21px;padding-top:20px;border-top:1px solid #d8d6cd}
 .job-head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:22px}
 h2,h3{margin:0}
@@ -65,7 +72,14 @@ h3{font-size:17px;font-weight:700;line-height:1.4;letter-spacing:.01em}
   .title-row{align-items:flex-start;flex-direction:column;gap:22px;padding:25px 0 21px}
   h1{font-size:clamp(39px,12vw,52px);letter-spacing:.02em;white-space:nowrap}
   .identity{padding:0 0 0 14px;font-size:16px;line-height:1.7}
-  .mast-bottom{align-items:flex-start;flex-direction:column;gap:8px}
+  .mast-bottom{align-items:flex-start;flex-wrap:wrap;gap:5px 14px;font-size:12px;letter-spacing:.02em}
+  .mast-bottom p:first-child{flex-basis:100%}
+  .mast-meta{font-size:10px;letter-spacing:.075em;gap:7px}
+  .mast-meta p:last-child{white-space:nowrap}
+  .education-grid{gap:16px}
+  .site-nav{gap:10px}
+  .section-label{font-size:13px}
+  .identity{white-space:normal}
   .section{grid-template-columns:1fr;gap:10px;padding:23px 5vw}
   .section-label{display:flex;gap:12px;align-items:baseline}
   .section-label:after{content:"";display:block;height:1px;flex:1;background:var(--line)}
@@ -90,19 +104,19 @@ h3{font-size:17px;font-weight:700;line-height:1.4;letter-spacing:.01em}
   .cn-name{margin-top:2.5mm;font-size:15pt}
   .identity{padding-left:4mm;font-size:11pt;line-height:1.65}
   .mast-bottom{padding-top:2.5mm;font-size:8pt}
-  .section{grid-template-columns:29mm minmax(0,1fr);gap:7mm;padding:4.2mm 12mm}
-  .section-label{font-size:7pt}
-  .section p{font-size:8.5pt;line-height:1.45}
+  .section{grid-template-columns:29mm minmax(0,1fr);gap:7mm;padding:5.1mm 12mm}
+  .section-label{font-size:8.25pt;letter-spacing:.04em}
+  .section p{font-size:9pt;line-height:1.48}
   .intro p{font-size:9.5pt;line-height:1.55}
-  .job+.job{margin-top:3.2mm;padding-top:3mm}
+  .job+.job{margin-top:3.6mm;padding-top:3.4mm}
   .job-head{gap:4mm}
   h3{font-size:10pt;line-height:1.3}
-  .job time{font-size:7.5pt}
+  .job time{font-size:8.25pt}
   .job-meta{margin:1mm 0 1.2mm;font-size:8pt}
   .project-grid,.education-grid{gap:5mm}
   .project h3,.education h3{font-size:8.8pt}
-  .project p{margin-top:1.3mm!important;font-size:8pt!important;line-height:1.42!important}
-  .education p{margin-top:1.2mm;font-size:8pt;line-height:1.42}
+  .project p{margin-top:1.4mm!important;font-size:8.4pt!important;line-height:1.46!important}
+  .education p{margin-top:1.2mm;font-size:8.5pt;line-height:1.5}
   .skills p{font-size:8pt;line-height:1.45}
   .footer{padding:3.2mm 12mm 4.5mm;border-top:1.2mm solid var(--navy);font-size:7.5pt}
   .footer strong{font-size:8pt}
@@ -119,41 +133,45 @@ h3{font-size:17px;font-weight:700;line-height:1.4;letter-spacing:.01em}
 
 <main class="sheet">
   <header class="masthead">
-    <div class="mast-meta"><p>Resume / Personal Profile</p><p>深圳湾 · 2026</p></div>
+    <div class="mast-meta"><p>Resume / Personal Profile</p><p>常驻深圳</p></div>
     <div class="title-row">
       <div><h1>DAVID YU</h1><p class="cn-name">小鱼</p></div>
-      <div class="identity"><p>国企 AI 产品经理</p><p>Claworld 创始人</p></div>
+      <div class="identity"><p>AI 数字化产品经理</p><p>Claworld 创始人</p></div>
     </div>
-    <div class="mast-bottom"><p>南加州大学 · 理学硕士</p><p><a href="https://github.com/David0936" target="_blank" rel="noopener">github.com/David0936 ↗</a></p></div>
+    <div class="mast-bottom"><p>南加州大学 · 理学硕士</p><p><a href="https://claworld.club/#about" target="_blank" rel="noopener">claworld.club ↗</a></p><p><a href="https://github.com/David0936" target="_blank" rel="noopener">github.com/David0936 ↗</a></p></div>
   </header>
 
   <section class="section intro">
     <div class="section-label">01 / 简介</div>
-    <div><p>从建筑信息模型（BIM）走进制造业，做工业数字孪生和 AI 应用。我习惯到现场看一次完整的操作，再把图纸、设备数据和人的判断做成可交互的产品。</p></div>
+    <div><p>我从建筑信息模型（BIM）走进制造业，现在做工业数字孪生和 AI 应用。我习惯先到车间看完一道工序，再和工程师一起把图纸、设备数据和现场经验做成可交互的三维场景。</p></div>
   </section>
 
   <section class="section experience">
-    <div class="section-label">02 / 工作经历</div>
+    <div class="section-label">02 / 工作与创作</div>
     <div>
       <article class="job">
-        <div class="job-head"><h3>中集安瑞科 · 科创孵化研究院</h3><time>2025.04 — 至今</time></div>
-        <span class="job-meta">数字化产品主管　/　深圳</span>
-        <p>负责能源化工与制造业的数字化产品。走访现场、梳理需求、验证原型，协调研发与供应商交付。把设备模型、传感器点位和车间工艺串成三维场景，开发文档处理与业务管理工具。</p>
+        <div class="job-head"><h3>中集安瑞科 · 科创孵化研究院</h3><time>2025–至今</time></div>
+        <span class="job-meta">AI 数字化产品经理　/　深圳</span>
+        <p>主导 <strong>3 家化工厂的数字化建设</strong>。先独立搭建工厂级 BIM 模型、制作工艺动画，再与团队推进数字孪生和 DCS 业务系统建设，并负责采购机器狗和其他机器人。</p>
       </article>
       <article class="job">
-        <div class="job-head"><h3>深圳中集建筑设计院有限公司</h3><time>2023.12 — 2025.03</time></div>
-        <span class="job-meta">BIM 助理工程师　/　深圳、马来西亚</span>
-        <p>参与数据中心等项目的建筑与机电建模，赴马来西亚驻场支持调试验收。为现场照片开发查重、识别和编号程序，整理中英文技术手册，制作参数化构件。</p>
+        <div class="job-head"><h3>深圳中集建筑设计院有限公司</h3><time>2024–2025</time></div>
+        <span class="job-meta">BIM 工程师　/　深圳、马来西亚</span>
+        <p>参与<a class="book-link" href="https://cgj.sz.gov.cn/zjcg/zh/content/post_11162825.html" target="_blank" rel="noopener noreferrer">深圳湾迁鸟书吧</a>的 BIM 设计与落地，参与马来西亚数据中心建设，驻场支持调试和验收。为现场照片开发查重、识别和编号程序。</p>
       </article>
       <article class="job">
-        <div class="job-head"><h3>NIC Structural Engineering Consultants</h3><time>2022.07 — 2023.03</time></div>
+        <div class="job-head"><h3>NIC Structural Engineering Consultants</h3><time>2022.07–2023.03</time></div>
         <span class="job-meta">BIM 结构工程师　/　美国尔湾</span>
         <p>为加州住宅项目建立结构模型，搭建 Revit 标准构件库，改进多人协作流程。</p>
       </article>
       <article class="job">
-        <div class="job-head"><h3>LA 侦查鸭 · 留学生媒体</h3><time>2019.10 — 2022.05</time></div>
+        <div class="job-head"><h3>LA 侦查鸭 · 留学生媒体</h3><time>2019.10–2022.05</time></div>
         <span class="job-meta">创始人、主编　/　美国洛杉矶</span>
         <p>创办留学生媒体与社群，负责内容策划、原创写作和线下活动，团队累计产出两百余篇原创内容。</p>
+      </article>
+      <article class="job school-media">
+        <div class="job-head"><h3>校园自媒体 · 天津</h3><time>2015–2018</time></div>
+        <p>在天津城建大学读书时，我运营的账号进入全国校园自媒体 Top 10。</p>
       </article>
     </div>
   </section>
@@ -170,15 +188,15 @@ h3{font-size:17px;font-weight:700;line-height:1.4;letter-spacing:.01em}
   <section class="section education" id="studies">
     <div class="section-label">04 / 教育背景</div>
     <div class="education-grid">
-      <article><h3>南加州大学 USC</h3><p>理学硕士，建筑设计与施工技术方向 · 2022</p></article>
-      <article><h3>VIA University College</h3><p>建筑设计与施工技术 · 2019</p></article>
-      <article><h3>天津城建大学</h3><p>管理学学士，工程管理 · 2019</p></article>
+      <article><h3>南加州大学 USC</h3><p>2020–2023 · 美国洛杉矶<br>理学硕士 · BIM 专业</p></article>
+      <article><h3>VIA University College</h3><p>2019 · 丹麦交换<br>建筑与土木工程双学位</p></article>
+      <article><h3>天津城建大学</h3><p>中国天津<br>管理学学士 · 工程管理</p></article>
     </div>
   </section>
 
   <section class="section skills">
     <div class="section-label">05 / 专业能力</div>
-    <div><p>产品原型与交付 · 工业数字孪生 · 点云建模 · Revit · Navisworks · AI 工作流<br>TypeScript · React / Next.js · Python · Node.js · 中英文项目协作</p></div>
+    <div><p>产品原型与交付 · 工业数字孪生 · BIM 建模 · 工艺动画 · Revit · Navisworks · AI 工作流<br>TypeScript · React / Next.js · Python · Node.js · 中英文项目协作</p></div>
   </section>
 
   <footer class="footer">

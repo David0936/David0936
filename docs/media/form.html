@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><title>转动储罐 · 外观示意</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#bed0df;color:#0d2841;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}main{position:absolute;inset:0;background:radial-gradient(ellipse at 46% 44%,#f3f7f9,#d6e3ee 54%,#adc4d8 110%);overflow:hidden;isolation:isolate}
+canvas,img{position:absolute;inset:0;height:100%;width:100%;object-fit:contain;display:block}
+img{background:#bed0df}canvas{cursor:grab;touch-action:pan-y;outline-offset:-4px}
+canvas:active{cursor:grabbing}canvas:focus-visible{outline:2px solid #164789}button{color:inherit;font:inherit;line-height:1;padding:0;border:0;background:none;cursor:pointer;min-height:38px;min-width:44px;font-weight:600}
+.bar{pointer-events:none;display:flex;justify-content:space-between;align-items:center;position:absolute;bottom:3%;left:5%;right:5%;font-size:clamp(12px,2.25vw,16px)}
+.bar span{display:flex;align-items:center;gap:.52em}.bar svg{width:1.4em;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round}
+.bar button{pointer-events:auto;color:#163959}.bar button:hover{text-decoration:underline;text-underline-offset:5px}
+[hidden]{display:none}
+</style></head>
+<body><main>
+<img id="fallback" src="vessel.jpg" alt="浅色背景上的白色卧式储罐外观">
+<canvas id="surface" hidden tabindex="0" role="slider" aria-label="旋转观察简化储罐的外观，左右方向键调整角度" aria-valuemin="0" aria-valuemax="359" aria-valuenow="0"></canvas>
+<div class="bar" id="bar" hidden><span><svg viewBox="0 0 28 18" aria-hidden="true"><path d="M2 9h24M7 4 2 9l5 5m14-10 5 5-5 5"/></svg>拖动旋转</span><button id="reset" type="button">复位</button></div></main>
+<script src="../assets/three.min.js"></script>
+<script>
+(()=>{
+'use strict';
+const T=window.THREE, canvas=document.querySelector('#surface'),bar=document.querySelector('#bar'),photo=document.querySelector('#fallback');
+if(!T)return;
+const gl=canvas.getContext('webgl2',{antialias:true,alpha:true})||canvas.getContext('webgl',{antialias:true,alpha:true});
+if(!gl)return;
+const renderer=new T.WebGLRenderer({canvas,context:gl,alpha:true,antialias:true});
+const scene=new T.Scene(), camera=new T.OrthographicCamera(-4,4,2.3,-2.3,.1,90);
+const body=new T.Group();
+scene.add(body);
+const ivory=new T.MeshStandardMaterial({color:0xe2e6e9,metalness:.095,roughness:.29});
+const trim=new T.MeshStandardMaterial({color:0xc4cfda,roughness:.5});
+const foot=new T.MeshStandardMaterial({color:0x284265,metalness:.25,roughness:.45});
+function add(geo,mat,x=0,y=0,z=0){
+ const m=new T.Mesh(geo,mat);m.position.set(x,y,z);body.add(m);return m
+}
+// An original stylised outer silhouette built with primitives. No CAD data is loaded.
+const line=[];
+for(let i=0;i<=32;i++){
+ const t=i*Math.PI/64;line.push(new T.Vector2(.727*Math.sin(t),-2.32-.425*Math.cos(t)));
+}
+for(let i=0;i<=32;i++){
+ const t=i*Math.PI/64;line.push(new T.Vector2(.727*Math.cos(t),2.32+.425*Math.sin(t)));
+}
+add(new T.LatheGeometry(line,112),ivory).rotation.z=Math.PI/2;
+for(const x of [-1,1]){
+ add(new T.TorusGeometry(.726,.011,12,96),trim,x*2.32).rotation.y=Math.PI/2;
+ add(new T.BoxGeometry(.17,.44,.94),foot,x*1.65,-.737);
+ add(new T.BoxGeometry(.32,.065,1.12),foot,x*1.65,-.979);
+}
+const sheet=document.createElement('canvas');sheet.width=512;sheet.height=256;
+const ctx=sheet.getContext('2d');ctx.scale(2,1);
+const g=ctx.createRadialGradient(128,128,5,128,128,128);
+g.addColorStop(0,'rgba(14,38,65,.46)');g.addColorStop(.61,'rgba(37,61,89,.21)');g.addColorStop(1,'rgba(42,70,98,0)');
+ctx.fillStyle=g;ctx.fillRect(0,0,256,256);
+const tex=new T.CanvasTexture(sheet);
+add(new T.PlaneGeometry(7.4,3.2),new T.MeshBasicMaterial({map:tex,transparent:true,depthWrite:false}),0,-1.02,0).rotation.x=-Math.PI/2;
+scene.add(new T.HemisphereLight(0xf6fbff,0x697d97,.63));
+function sun(c,p,x,y,z){
+ const v=new T.DirectionalLight(c,p);v.position.set(x,y,z);scene.add(v);
+}
+sun(0xfff4db,.82,-3,5,3);sun(0xa5caff,.58,4,2,-3);sun(0xfff2e4,.19,-1,0,-3);
+const initial=-26;let angle=initial;
+camera.position.set(0,2.9,10);camera.lookAt(0,-.18,0);
+function draw(){
+ body.rotation.y=angle*Math.PI/180;const a=((Math.round(angle)%360)+360)%360;
+ canvas.setAttribute('aria-valuenow',String(a));canvas.setAttribute('aria-valuetext',a+' 度');
+ renderer.render(scene,camera)
+}
+function resize(){
+ if(!innerWidth||!innerHeight)return;
+ const aspect=innerWidth/innerHeight,half=Math.max(3.34,1.85*aspect);
+ camera.left=-half;camera.right=half;camera.top=half/aspect;camera.bottom=-half/aspect;
+ camera.updateProjectionMatrix();renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));
+ renderer.setSize(innerWidth,innerHeight,false);draw()
+}
+let start=null;
+canvas.onpointerdown=e=>{if(e.button!==0||start)return;start={x:e.clientX,angle,id:e.pointerId};canvas.setPointerCapture(e.pointerId)};
+canvas.onpointermove=e=>{if(start&&start.id===e.pointerId){angle=start.angle+(e.clientX-start.x)*326/innerWidth;draw()}};
+canvas.onpointerup=canvas.onpointercancel=canvas.onlostpointercapture=()=>{start=null};
+canvas.onkeydown=e=>{
+ if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(e.key))return;
+ e.preventDefault();angle=e.key==='Home'?0:e.key==='End'?359:angle+(['ArrowLeft','ArrowDown'].includes(e.key)?-10:10);draw()
+};
+document.querySelector('#reset').onclick=()=>{angle=initial;draw()};
+canvas.addEventListener('webglcontextlost',()=>{canvas.hidden=bar.hidden=true;photo.hidden=false});
+addEventListener('resize',resize);
+resize();canvas.hidden=bar.hidden=false;photo.hidden=true;
+})();
+</script>
+</body></html>
