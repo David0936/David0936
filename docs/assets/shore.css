@@ -728,3 +728,30 @@ body .mast:not(.solid) a{pointer-events:auto}
 .cue-list button:hover,.cue-list button[aria-current]{color:var(--gold);border-color:var(--gold)}
 @media(max-width:510px){.cue-list{padding:0}.cue-list button{font-size:14px}}
 
+
+/* Covers use the author's original square crop. Keep every headline visible. */
+#results .illustrated .bookTag{display:flex;justify-content:start}
+.illustrated .bookTag img{width:min(100%,110px);aspect-ratio:1;height:auto;object-fit:cover;border-radius:5px;background:#10233d;transition:transform .23s var(--ease)}
+.illustrated:hover .bookTag img{transform:scale(1.035)}
+.people-kicker{font-size:13px;font-weight:650;letter-spacing:.06em;color:var(--blue);display:flex;align-items:center;gap:13px;line-height:1.55;margin-bottom:7px}
+.people-kicker time{font-weight:530;font-variant-numeric:tabular-nums;color:#586b81;letter-spacing:.045em}
+#results .bookrow>div{min-width:0}
+#results .bookrow h3{overflow-wrap:anywhere}
+#pages{flex-wrap:wrap;justify-content:end}
+#pages button{flex-shrink:0}
+@media (max-width:780px){
+ #results .bookrow.illustrated{grid-template-columns:minmax(0,1fr) clamp(69px,19vw,94px);grid-template-rows:auto auto;column-gap:16px;row-gap:9px;padding-block:24px}
+ #results .illustrated .bookTag{grid-area:1 / 2;align-self:start;padding-top:2px}
+ #results .illustrated>div{grid-area:1 / 1}
+ #results .illustrated .read-time{grid-area:2 / 1;justify-self:start;color:#53657a}
+ #results .illustrated>.ico{grid-area:2 / 2;justify-self:end}
+ #results .illustrated h3{font-size:clamp(17px,4.9vw,22px);line-height:1.46;letter-spacing:-.02em}
+ #results .illustrated p{font-size:14px;line-height:1.66;margin-top:8px}
+ #results .illustrated .people-kicker{font-size:12px;margin:0 0 5px}
+ .paging{flex-wrap:wrap;row-gap:5px}
+ #pages{max-width:100%;justify-content:center}
+ #pages:has(:nth-child(5)){flex-basis:100%;margin-top:9px}
+}
+@media(max-width:410px){#pages:has(:nth-child(4)){flex-basis:100%;margin-top:8px}#pages button{min-width:39px}}
+@media(prefers-reduced-motion:reduce){.illustrated:hover .bookTag img{transform:none}}
+

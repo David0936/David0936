@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>DAVID YU · 小鱼的书桌</title>
@@ -6,6 +6,34 @@
     <atom:link href="https://claworld.club/feed.xml" rel="self" type="application/rss+xml" />
     <description>小鱼的工厂手记、独立产品、实操教程与人物写作。</description>
     <language>zh-CN</language>
+    <item>
+      <title>未来十年最重要的技能｜Dan Koe</title>
+      <link>https://claworld.club/read/dan-koe/</link>
+      <guid isPermaLink="true">https://claworld.club/read/dan-koe/</guid>
+      <category>人物</category>
+      <description>AI 能替你把事情做完。先决定做什么、试过之后再改主意，这两件事交给谁？</description>
+    </item>
+    <item>
+      <title>薄肌教父Alan对话孙哥：4个半小时，聊透孙学、薄肌、黄毛和版本答案</title>
+      <link>https://claworld.club/read/conversation/</link>
+      <guid isPermaLink="true">https://claworld.club/read/conversation/</guid>
+      <category>人物</category>
+      <description>从一顿饭交给 AI 记账，到做决定之前先把地图打开。四小时二十二分钟的对谈，拆成十八个问题。</description>
+    </item>
+    <item>
+      <title>她做了16年眉毛，最后得到的却不是一门手艺</title>
+      <link>https://claworld.club/read/cc/</link>
+      <guid isPermaLink="true">https://claworld.club/read/cc/</guid>
+      <category>人物</category>
+      <description>白天接客人，晚上展开沙发床。后来她走上讲台，开始琢磨怎么把手上的那点分寸教给别人。</description>
+    </item>
+    <item>
+      <title>一切的压抑，都源于没有薄肌</title>
+      <link>https://claworld.club/read/alan/</link>
+      <guid isPermaLink="true">https://claworld.club/read/alan/</guid>
+      <category>人物</category>
+      <description>他先教人开口说英语，后来教人练身体。一路追着邵艾伦的视频看，我发现他始终在讲同一件事。</description>
+    </item>
     <item>
       <title>用 AI 做完一座工厂，我最想给你看的，是那个没动的罐子</title>
       <link>https://claworld.club/read/tank/</link>

@@ -18,3 +18,14 @@ for (const a of document.querySelectorAll('.jump,.railTop'))a.addEventListener('
  e.preventDefault();history.replaceState(history.state,'',id);t.scrollIntoView({block:'start'});
  if(e.detail===0){t.tabIndex=-1;t.focus({preventScroll:true})}
 });
+
+for(const jump of document.querySelectorAll('.mini-jump')){
+ jump.addEventListener('click',event=>{
+  if(event.metaKey||event.ctrlKey||event.altKey||event.shiftKey||event.defaultPrevented)return;
+  const id=jump.getAttribute('href'),target=document.getElementById(id.slice(1));if(!target)return;
+  event.preventDefault();jump.closest('details').open=false;
+  history.replaceState(history.state,'',id);
+  target.tabIndex=-1;target.focus({preventScroll:true});
+  target.scrollIntoView({block:'start',behavior:'instant'});
+ });
+}
