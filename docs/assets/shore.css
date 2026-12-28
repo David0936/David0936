@@ -755,3 +755,14 @@ body .mast:not(.solid) a{pointer-events:auto}
 @media(max-width:410px){#pages:has(:nth-child(4)){flex-basis:100%;margin-top:8px}#pages button{min-width:39px}}
 @media(prefers-reduced-motion:reduce){.illustrated:hover .bookTag img{transform:none}}
 
+
+#search-progress{margin:.9rem 0;color:#425b73;font-size:.95rem}
+@media(max-width:540px){
+ .paging{justify-content:space-between}
+ #pages:has(:nth-child(5)){display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:0;width:100%}
+ #pages:has(:nth-child(5)) button{min-width:0;min-height:44px}
+}
+@media(max-width:375px){
+ #pages:has(:nth-child(8)){grid-auto-flow:row;grid-template-columns:repeat(4,1fr);max-width:220px;margin-inline:auto}
+}
+

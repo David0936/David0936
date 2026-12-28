@@ -408,11 +408,40 @@ const books=JSON.parse($('#book-index').textContent),bookList=$('#results'),sear
 const rows=new Map(all('.bookrow').map(a=>[a.dataset.id,a]));
 for(const a of books)a.hay=(rows.get(a.id).textContent+' '+a.source+' '+a.body).normalize('NFKC').toLowerCase();
 let shelf='',pageNumber=1;
+let indexState='idle',wantedPage=1;
+const searchNotice=$('#search-progress');
+function loadFullText(){
+ if(indexState==='ready'||indexState==='loading')return;
+ indexState='loading';
+ const script=document.createElement('script');
+ script.src='assets/reading-index.js?v='+$('#book-index').dataset.revision;
+ script.accept=data=>{
+  if(!books.every(b=>typeof data?.[b.id]==='string'))return;
+  for(const b of books)b.hay+=' '+data[b.id].normalize('NFKC').toLowerCase();
+  indexState='ready';
+ };
+ function done(){
+  script.remove();
+  if(indexState!=='ready')indexState='failed';
+  if(search.value.trim()){pageNumber=wantedPage;refreshBooks(false)}
+ }
+ script.onload=script.onerror=done;
+ document.head.append(script)
+}
+search.addEventListener('focus',loadFullText);
+addEventListener('online',()=>{if(search.value.trim()&&indexState==='failed')loadFullText()});
 function expandFilter(show){$('#sortRow').hidden=!show;$('.filterOpen').setAttribute('aria-expanded',String(show))}
 $('.filterOpen').onclick=()=>expandFilter($('#sortRow').hidden);
 function refreshBooks(saveState=false){
  const parts=search.value.normalize('NFKC').trim().toLowerCase().split(/\s+/).filter(Boolean);
+ if(parts.length&&indexState==='idle')loadFullText();
+ wantedPage=pageNumber;
+ const pending=parts.length&&indexState==='loading';
+ searchNotice.hidden=!parts.length||indexState==='ready';
+ searchNotice.textContent=searchNotice.hidden?'':pending?'正在搜索正文…':'正文暂时未加载，当前仅搜索标题与简介。';
+ bookList.setAttribute('aria-busy',String(!!pending));
  let found=books.filter(a=>(!shelf||a.lanes.includes(shelf))&&(!source.value||a.source===source.value)&&(!topic.value||a.topic===topic.value)&&parts.every(s=>a.hay.includes(s)));
+ if(shelf==='people')found.sort((a,b)=>a.rank-b.rank);
  if(order.value==='old')found.reverse();if(['short','long'].includes(order.value))found.sort((a,b)=>(a.chars-b.chars)*(order.value==='long'?-1:1));
  const surprise=$('#shuffle');surprise.hidden=found.length<2;
  const randomize=()=>{const pool=found.filter(a=>!surprise.href.endsWith('/'+a.id+'/index.html'));if(pool.length)surprise.href=rows.get(pool[Math.floor(Math.random()*pool.length)].id).href};
@@ -422,8 +451,8 @@ function refreshBooks(saveState=false){
  for(const el of rows.values())el.hidden=true;
  const from=(pageNumber-1)*perPage;
  for(const a of found.slice(from,from+perPage)){const el=rows.get(a.id);bookList.append(el);el.hidden=false}
- $('#empty').hidden=found.length>0;
- $('#result-count').textContent=found.length?(from+1)+'–'+Math.min(from+perPage,found.length)+' / '+found.length+' 篇':'共 0 篇';
+ $('#empty').hidden=found.length>0||!!pending;
+ $('#result-count').textContent=found.length?(from+1)+'–'+Math.min(from+perPage,found.length)+' / '+found.length+' 篇':pending?'搜索中…':'共 0 篇';
  const pages=$('#pages');pages.replaceChildren();
  for(let i=1;i<=maxP&&maxP>1;i++){
   const b=document.createElement('button');b.type='button';b.textContent=String(i);b.setAttribute('aria-label','第 '+i+' 页');if(i===pageNumber)b.setAttribute('aria-current','page');
@@ -448,7 +477,7 @@ const update=()=>{pageNumber=1;refreshBooks(true)};
 for(const b of all('[data-shelf]'))b.onclick=()=>{shelf=b.dataset.shelf;update()};
 for(const b of all('.resetAll'))b.onclick=()=>{restoreBooks('');refreshBooks(true);search.focus({preventScroll:true})};
 for(const field of [source,order,topic])field.onchange=update;
-search.oninput=update;
+search.oninput=()=>{if(search.value.trim()&&indexState==='failed')loadFullText();update()};
 restoreBooks(location.hash.startsWith('#library?')?location.hash.slice(9):'');
 const paths={work:'work',read:'library',about:'about',contact:'contact'};
 const shortcuts={writing:'library',read:'library',tools:'work',cv:'about',homepage:'home',random:'library',cinema:'work',desk:'library',archive:'library'};
